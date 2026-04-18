@@ -1,0 +1,8 @@
+# Core dependencies for the INN outlier benchmark project
+# Recommended Python version: 3.10+ (tested code structure is compatible with Python 3.11)
+
+numpy
+scipy
+matplotlib
+scikit-learn
+torch

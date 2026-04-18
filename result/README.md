@@ -1,0 +1,1 @@
+python stitch_pdfs.py --root . --dataset circles_2d --output results/circles_2d_panel
